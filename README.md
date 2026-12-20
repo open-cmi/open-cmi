@@ -1,3 +1,1 @@
 - 👋 Hi, I’m @open-cmi
-- noone
-- to be someone
